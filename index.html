@@ -3,51 +3,66 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Otilia Manasoiu is a PhD researcher working on Lyman-alpha forest cosmology, covariance modelling and DESI forecasts.">
-  <meta name="theme-color" content="#050611">
+  <meta name="description" content="Otilia Manasoiu is a PhD student at UCL and a member of DESI, working on analytical covariances, fiducial-cosmology tests and forecasts for 3D Lyman-alpha forest analyses.">
+  <meta name="theme-color" content="#000000">
   <title>Otilia Manasoiu — Cosmology</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23000'/%3E%3Cpath d='M16 4l2.7 9.3L28 16l-9.3 2.7L16 28l-2.7-9.3L4 16l9.3-2.7z' fill='%23a7d9e8'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <canvas id="global-starfield" aria-hidden="true"></canvas>
-<header class="cosmos"><canvas id="starfield" aria-hidden="true"></canvas>
+<header class="cosmos">
 <div class="nav-wrap"><nav class="nav" aria-label="Primary"><a class="brand" href="index.html">Otilia Manasoiu</a><button class="menu-button" aria-expanded="false" aria-label="Open menu">☰</button><div class="nav-links">
 <a href="about.html">about</a>
+<a href="research.html">research</a>
 <a href="publications.html">publications</a>
-<a href="code.html">code</a>
 <a href="talks.html">talks</a>
+<a href="code.html">code</a>
 <a href="cv.html">cv</a>
 </div></nav></div>
 <section class="hero">
   <div class="hero-copy">
     <p class="eyebrow">Cosmology · Lyman-α forest · DESI</p>
     <h1>Otilia<br>Manasoiu</h1>
-    <p class="lead">PhD researcher at University College London, developing analytical methods to understand the covariance of three-dimensional Lyman-α forest clustering and forecast the cosmological reach of future surveys.</p>
-    <div class="hero-actions"><a class="button primary" href="publications.html">Explore research</a><a class="button" href="https://github.com/OtiliaIrina" target="_blank" rel="noreferrer">View GitHub ↗</a></div>
+    <p class="lead">PhD student at University College London and member of the Dark Energy Spectroscopic Instrument (DESI) collaboration. I am building an analytical covariance for 3D Lyman-α forest analyses, and testing how robust DESI's high-redshift measurements are to the cosmology we assume.</p>
+    <div class="hero-actions"><a class="button primary" href="research.html">Explore research</a><a class="button" href="talks.html">Talks</a><a class="button" href="https://github.com/OtiliaIrina" target="_blank" rel="noreferrer">GitHub ↗</a></div>
   </div>
-  <aside class="hero-meta" aria-label="Research summary">
-    <strong>Based at</strong><p>Department of Physics & Astronomy<br>University College London</p>
-    <strong>Working on</strong><p>Analytical covariance matrices, 2D FFTLog, full-shape validation and high-redshift forecasting.</p>
+  <aside class="hero-meta" aria-label="Summary">
+    <strong>Based at</strong><p>Department of Physics &amp; Astronomy<br>University College London</p>
+    <strong>Supervisors</strong><p>Calum Gordon · Benjamin Joachimi</p>
     <strong>Collaboration</strong><p>Dark Energy Spectroscopic Instrument (DESI)</p>
   </aside>
-</section></header>
+</section>
+</header>
 <main id="main">
 <section class="section">
   <p class="kicker">Research focus</p>
   <h2>Turning a forest of absorption lines into a map of the Universe.</h2>
-  <p class="section-intro">The Lyman-α forest traces matter at redshifts that are difficult to reach with ordinary galaxy surveys. My work focuses on the statistical machinery needed to extract that information accurately and efficiently.</p>
+  <p class="section-intro">The Lyman-α forest traces matter at redshifts 2 &lt; z &lt; 4, where galaxies become too faint to map. DESI has now measured it in more than 820,000 quasar spectra. My work is on the statistical machinery needed to turn those measurements into reliable cosmology.</p>
   <div class="grid">
-    <article class="card"><span class="card-index">01</span><h3>Analytical covariance</h3><p>Building a real-space covariance model for Lyman-α correlation functions from Fourier-space signal, aliasing and spectral-noise contributions.</p></article>
-    <article class="card"><span class="card-index">02</span><h3>2D FFTLog transforms</h3><p>Using multipole decompositions and two-dimensional FFTLog machinery to propagate anisotropic power-spectrum information into correlation-function space.</p></article>
-    <article class="card"><span class="card-index">03</span><h3>Forecasting DESI</h3><p>Studying what future Lyman-α, quasar and high-redshift tracer samples can teach us about cosmic expansion and structure growth.</p></article>
+    <article class="card"><span class="card-index">01</span><h3>Analytical covariance</h3><p>A fast, noise-free real-space covariance for the Lyα correlation functions, built from a Gaussian Fourier-space model, Legendre multipoles and 2D-FFTLog. It is an alternative to the smoothed covariance estimated from sky subsamples.</p></article>
+    <article class="card"><span class="card-index">02</span><h3>Fiducial-cosmology tests</h3><p>Checking that DESI's Lyα distance and Alcock–Paczyński measurements don't depend on the cosmology assumed to build the correlations and model templates, for the DR2 full-shape and upcoming DR3 analyses.</p></article>
+    <article class="card"><span class="card-index">03</span><h3>Forecasts for DESI Run 2</h3><p>Using the analytical covariance for real-space Fisher forecasts of a high-redshift 3×2pt analysis that combines the forest, quasars and new tracers such as Lyman-break galaxies.</p></article>
   </div>
 </section>
-<section class="section narrow"><p class="kicker">Current direction</p><h2>From covariance modelling to cosmological forecasts.</h2><p class="section-intro">A reliable covariance matrix is the bridge between a theoretical signal and trustworthy parameter constraints. I am developing that bridge for the anisotropic three-dimensional Lyman-α forest.</p></section>
+<section class="section narrow">
+  <p class="kicker">Latest</p>
+  <h2>News</h2>
+  <ul class="timeline">
+    <li><time class="upcoming">Apr 2027</time><div><strong>Observing at Kitt Peak</strong><p>Upcoming observing run on the 4 m Mayall Telescope in Arizona, home of the DESI instrument.</p></div></li>
+    <li><time>Dec 2026</time><div><strong>Talk at the DESI winter collaboration meeting, Paris</strong><p>Fiducial-cosmology tests for the DR3 Lyα BAO analysis, and a spotlight on the analytical covariance project.</p></div></li>
+    <li><time>Sep 2026</time><div><strong>Co-organising the UCL cosmology seminars</strong><p>Inviting and hosting speakers for the cosmology group's seminar series.</p></div></li>
+    <li><time>Aug 2026</time><div><strong>DESI DR2 Lyα full-shape papers released</strong><p>Co-author of the <a href="https://arxiv.org/abs/2607.27410" target="_blank" rel="noreferrer">DR2 Results IV</a> and <a href="https://arxiv.org/abs/2607.27411" target="_blank" rel="noreferrer">full-shape validation</a> papers. I contributed the w0waCDM fiducial-cosmology test.</p></div></li>
+    <li><time>Summer 2026</time><div><strong>Talk at the DESI summer collaboration meeting</strong><p>Presenting my analytical covariance and fiducial-cosmology work to the Lyα working group.</p></div></li>
+  </ul>
+  <p><a class="more-link" href="talks.html">All talks →</a></p>
+</section>
 </main>
-<footer><div class="footer-inner"><span>© <span data-year></span> Otilia Manasoiu</span><span><a href="https://github.com/OtiliaIrina" target="_blank" rel="noreferrer">GitHub</a> · Built as a lightweight static site.</span></div></footer>
-<script src="stars.js"></script>
-</body></html>
+<footer><div class="footer-inner"><span>© <span data-year></span> Otilia Manasoiu</span><span><a href="https://github.com/OtiliaIrina" target="_blank" rel="noreferrer">GitHub</a> · Department of Physics &amp; Astronomy, UCL</span></div></footer>
+<script src="stars.js?v=3"></script>
+</body>
+</html>

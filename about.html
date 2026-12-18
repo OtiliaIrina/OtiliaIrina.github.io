@@ -3,41 +3,53 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="About Otilia Manasoiu and her research in observational cosmology.">
-  <meta name="theme-color" content="#050611">
+  <meta name="description" content="About Otilia Manasoiu, PhD student in cosmology at UCL and member of DESI.">
+  <meta name="theme-color" content="#000000">
   <title>About — Otilia Manasoiu</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23000'/%3E%3Cpath d='M16 4l2.7 9.3L28 16l-9.3 2.7L16 28l-2.7-9.3L4 16l9.3-2.7z' fill='%23a7d9e8'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <canvas id="global-starfield" aria-hidden="true"></canvas>
-<header class="cosmos page-top"><canvas id="starfield" aria-hidden="true"></canvas>
+<header class="cosmos page-top">
 <div class="nav-wrap"><nav class="nav" aria-label="Primary"><a class="brand" href="index.html">Otilia Manasoiu</a><button class="menu-button" aria-expanded="false" aria-label="Open menu">☰</button><div class="nav-links">
 <a href="about.html" aria-current="page">about</a>
+<a href="research.html">research</a>
 <a href="publications.html">publications</a>
-<a href="code.html">code</a>
 <a href="talks.html">talks</a>
+<a href="code.html">code</a>
 <a href="cv.html">cv</a>
 </div></nav></div>
-<section class="page-hero"><p class="eyebrow">Otilia Manasoiu</p><h1>About</h1><p>I work where cosmological theory, statistical inference and scientific computing meet.</p></section></header>
-<main id="main"><article class="content">
+<section class="page-hero"><p class="eyebrow">Otilia Manasoiu</p><h1>About</h1><p>I work where cosmological theory, statistical inference and scientific computing meet.</p></section>
+</header>
+<main id="main">
+<article class="content">
 <p class="kicker">Biography</p>
 <h2>Understanding the high-redshift Universe through its correlations.</h2>
-<p>I am a PhD researcher in the Department of Physics & Astronomy at University College London and a member of the DESI collaboration. My research centres on the three-dimensional Lyman-α forest, a field of absorption measured along the sightlines to distant quasars.</p>
-<p>I am particularly interested in the covariance of Lyman-α correlation functions: how uncertainties vary from bin to bin, why different separations are correlated, and how signal, sparse transverse sampling and spectral noise combine in a realistic survey.</p>
-<p>My current work develops an analytical covariance in Fourier space and transforms it into real space using multipole decompositions and 2D FFTLog methods. The broader aim is to make fast, interpretable covariance models available for survey validation, likelihood analyses and Fisher forecasts.</p>
+<div class="about-intro">
+  <img class="portrait" src="assets/avatar-640.jpg" alt="Portrait of Otilia Manasoiu" width="180" height="180">
+  <div>
+    <p>I am a PhD student in the Department of Physics &amp; Astronomy at University College London, supervised by Calum Gordon and Benjamin Joachimi, and a member of the Dark Energy Spectroscopic Instrument (DESI) collaboration.</p>
+    <p>My research is on the three-dimensional Lyman-α forest: the absorption that neutral hydrogen leaves in the spectra of distant quasars, which lets us map matter and measure the expansion of the Universe at redshifts above two.</p>
+  </div>
+</div>
+<p>My main project is an analytical real-space covariance for the Lyα auto-correlation and its cross-correlation with quasars. Today these covariances are estimated from subsamples of the data and then smoothed, which works well but may introduce a small bias that will matter more as data sets grow. An analytical covariance is fast to recompute, which also makes it useful for forecasting future surveys such as DESI Run 2.</p>
+<p>Within DESI I also test how robust the Lyα BAO and full-shape measurements are to the fiducial cosmology assumed in the analysis. This started as service work for the Lyα working group and is growing into a supporting paper for the DR3 analyses.</p>
 <hr class="rule">
-<h2>Research interests</h2>
+<h2>Beyond research</h2>
 <ul class="list-clean">
-<li><strong>Lyman-α forest cosmology</strong>Large-scale structure and cosmic expansion at redshift z ≳ 2.</li>
-<li><strong>Covariance modelling</strong>Analytical, numerical and mock-based descriptions of correlated uncertainties.</li>
-<li><strong>Full-shape inference</strong>Extracting information beyond the baryon acoustic oscillation peak.</li>
-<li><strong>Forecasting</strong>Connecting future survey design to expected cosmological constraints.</li>
+<li><strong>Teaching</strong>Postgraduate teaching assistant at the UCL Observatory (UCLO), helping undergraduates with their astronomy lab.</li>
+<li><strong>Seminars and journal clubs</strong>Co-organiser of the UCL cosmology seminars since September 2026. I also take part in CosmoCake, the cosmology journal club, and FLATs, the PhD student seminar series.</li>
+<li><strong>CosmoHike</strong>I founded CosmoHike, a monthly hiking group for the UCL astro group: a train out of London and a day of walking and conversation. For this academic year it is funded by a proposal I wrote.</li>
+<li><strong>Observing</strong>In April 2027 I will observe at the 4 m Mayall Telescope at Kitt Peak, Arizona, where DESI is installed.</li>
 </ul>
-</article></main>
-<footer><div class="footer-inner"><span>© <span data-year></span> Otilia Manasoiu</span><span><a href="https://github.com/OtiliaIrina" target="_blank" rel="noreferrer">GitHub</a> · Built as a lightweight static site.</span></div></footer>
-<script src="stars.js"></script>
-</body></html>
+</article>
+</main>
+<footer><div class="footer-inner"><span>© <span data-year></span> Otilia Manasoiu</span><span><a href="https://github.com/OtiliaIrina" target="_blank" rel="noreferrer">GitHub</a> · Department of Physics &amp; Astronomy, UCL</span></div></footer>
+<script src="stars.js?v=3"></script>
+</body>
+</html>

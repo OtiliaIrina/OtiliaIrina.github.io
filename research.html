@@ -3,44 +3,54 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Research projects by Otilia Manasoiu in Lyman-alpha forest cosmology and covariance modelling.">
-  <meta name="theme-color" content="#050611">
+  <meta name="description" content="Research by Otilia Manasoiu: analytical covariance for 3D Lyman-alpha forest analyses, fiducial-cosmology tests for DESI, and DESI Run 2 forecasts.">
+  <meta name="theme-color" content="#000000">
   <title>Research — Otilia Manasoiu</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23000'/%3E%3Cpath d='M16 4l2.7 9.3L28 16l-9.3 2.7L16 28l-2.7-9.3L4 16l9.3-2.7z' fill='%23a7d9e8'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <canvas id="global-starfield" aria-hidden="true"></canvas>
-<header class="cosmos page-top"><canvas id="starfield" aria-hidden="true"></canvas>
+<header class="cosmos page-top">
 <div class="nav-wrap"><nav class="nav" aria-label="Primary"><a class="brand" href="index.html">Otilia Manasoiu</a><button class="menu-button" aria-expanded="false" aria-label="Open menu">☰</button><div class="nav-links">
 <a href="about.html">about</a>
-<a href="publications.html" aria-current="page">publications</a>
-<a href="code.html">code</a>
+<a href="research.html" aria-current="page">research</a>
+<a href="publications.html">publications</a>
 <a href="talks.html">talks</a>
+<a href="code.html">code</a>
 <a href="cv.html">cv</a>
 </div></nav></div>
-<section class="page-hero"><p class="eyebrow">Otilia Manasoiu</p><h1>Research</h1><p>Selected research themes and ongoing work in Lyman-α forest cosmology.</p></section></header>
-<main id="main"><article class="content">
-<p class="kicker">Ongoing work</p>
-<h2>Analytical Lyman-α covariance</h2>
-<p>I am constructing a Gaussian analytical covariance for the anisotropic three-dimensional Lyman-α forest correlation function. The calculation begins with the measured Fourier-space power, including the cosmological signal, transverse-sampling aliasing and spectral noise, and propagates these contributions into real-space separation bins.</p>
-<span class="tag">Covariance · Fourier space · real space</span>
+<section class="page-hero"><p class="eyebrow">Otilia Manasoiu</p><h1>Research</h1><p>Covariance modelling, robustness tests and forecasts for 3D Lyman-α forest cosmology with DESI.</p></section>
+</header>
+<main id="main">
+<article class="content">
+<p class="kicker">Main project</p>
+<h2>An analytical covariance for 3D Lyman-α forest analyses</h2>
+<p>DESI measures two Lyα correlation functions: the forest auto-correlation and its cross-correlation with quasars, each in thousands of bins of separation along and across the line of sight. Their covariance is currently estimated from about a thousand sky subsamples, far fewer than the number of bins, so the off-diagonal elements are noisy and have to be smoothed before the matrix can be inverted.</p>
+<p>I am building an analytical alternative. Starting from a Gaussian model of the Fourier-space covariance, including the flux power spectrum, aliasing from the discrete quasar sightlines and spectral noise (computed with <a href="https://github.com/igmhub/lyaforecast" target="_blank" rel="noreferrer">lyaforecast</a>), I decompose it into Legendre multipoles and evaluate the double spherical-Bessel transforms with 2D-FFTLog. The pure-noise term is computed directly in configuration space from the pixel pairs. I am validating each ingredient against DESI DR2-like synthetic data sets.</p>
+<span class="tag">Covariance · 2D-FFTLog · Legendre multipoles · validation with mocks</span>
 <hr class="rule">
-<h2>2D FFTLog and multipoles</h2>
-<p>The Lyman-α power spectrum depends on both wavenumber and angle to the line of sight. I decompose this anisotropic information into Legendre multipoles, transform the radial dependence efficiently, and reconstruct the covariance over parallel and transverse separations.</p>
-<span class="tag">FFTLog · Legendre multipoles · correlation functions</span>
+<p class="kicker">DESI service work</p>
+<h2>Fiducial-cosmology tests</h2>
+<p>To measure 3D correlations we convert angles and redshifts into comoving separations, and build the model from a template power spectrum. Both steps assume a fiducial cosmology. The distances we recover should not depend on that choice, and as the error bars shrink this has to be checked again for each new analysis.</p>
+<p>For the DESI DR2 Lyα full-shape analysis, I ran the test with an extreme fiducial cosmology (the w0waCDM best fit of DESI DR2 BAO combined with the CMB) on synthetic data. The recovered Alcock–Paczyński parameter was essentially unchanged; this test is part of the <a href="https://arxiv.org/abs/2607.27411" target="_blank" rel="noreferrer">DR2 full-shape validation paper</a>. I am now running the corresponding tests for the upcoming DR3 BAO analysis, and we plan to turn them into a supporting paper.</p>
+<span class="tag">DESI DR2 full shape · DR3 BAO · Alcock–Paczyński</span>
 <hr class="rule">
-<h2>Full-shape validation</h2>
-<p>I have also worked on fiducial-cosmology tests for Lyman-α full-shape analyses. These tests examine whether the inference pipeline remains unbiased when the cosmology used to convert observed angles and redshifts into comoving coordinates differs from the cosmology of the data.</p>
-<span class="tag">DESI · validation · full shape</span>
+<p class="kicker">Next</p>
+<h2>Forecasts for DESI Run 2</h2>
+<p>DESI Run 2, the successor to the main DESI survey, will increase the density of high-redshift quasars and add Lyman-break galaxies and Lyα emitters. These can be used as tracers and, for the brightest galaxies, as new forest sightlines. Because the analytical covariance is cheap to recompute for different survey designs, I will use it for real-space Fisher forecasts of a 3×2pt analysis combining the forest auto-correlation, the forest–tracer cross-correlation and the tracer auto-correlation.</p>
+<span class="tag">Fisher forecasts · 3×2pt · high-redshift tracers</span>
 <hr class="rule">
-<h2>Future-survey forecasts</h2>
-<p>My forecasting work looks ahead to denser quasar samples and additional high-redshift tracers, asking which combinations of auto- and cross-correlations provide the most useful information about expansion, growth and survey design.</p>
-<span class="tag">Fisher forecasts · quasars · future tracers</span>
-</article></main>
-<footer><div class="footer-inner"><span>© <span data-year></span> Otilia Manasoiu</span><span><a href="https://github.com/OtiliaIrina" target="_blank" rel="noreferrer">GitHub</a> · Built as a lightweight static site.</span></div></footer>
-<script src="stars.js"></script>
-</body></html>
+<p class="kicker">Further ahead</p>
+<h2>Direct cosmological inference</h2>
+<p>Another direction I would like to pursue is fitting cosmological parameters directly to the Lyα correlation functions, instead of first compressing them into BAO and Alcock–Paczyński parameters.</p>
+</article>
+</main>
+<footer><div class="footer-inner"><span>© <span data-year></span> Otilia Manasoiu</span><span><a href="https://github.com/OtiliaIrina" target="_blank" rel="noreferrer">GitHub</a> · Department of Physics &amp; Astronomy, UCL</span></div></footer>
+<script src="stars.js?v=3"></script>
+</body>
+</html>

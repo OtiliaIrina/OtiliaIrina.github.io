@@ -3,39 +3,44 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Scientific software and tools used by Otilia Manasoiu.">
-  <meta name="theme-color" content="#050611">
+  <meta name="description" content="Scientific software Otilia Manasoiu uses and contributes to for Lyman-alpha forest analyses.">
+  <meta name="theme-color" content="#000000">
   <title>Code — Otilia Manasoiu</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23000'/%3E%3Cpath d='M16 4l2.7 9.3L28 16l-9.3 2.7L16 28l-2.7-9.3L4 16l9.3-2.7z' fill='%23a7d9e8'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <canvas id="global-starfield" aria-hidden="true"></canvas>
-<header class="cosmos page-top"><canvas id="starfield" aria-hidden="true"></canvas>
+<header class="cosmos page-top">
 <div class="nav-wrap"><nav class="nav" aria-label="Primary"><a class="brand" href="index.html">Otilia Manasoiu</a><button class="menu-button" aria-expanded="false" aria-label="Open menu">☰</button><div class="nav-links">
 <a href="about.html">about</a>
+<a href="research.html">research</a>
 <a href="publications.html">publications</a>
-<a href="code.html" aria-current="page">code</a>
 <a href="talks.html">talks</a>
+<a href="code.html" aria-current="page">code</a>
 <a href="cv.html">cv</a>
 </div></nav></div>
-<section class="page-hero"><p class="eyebrow">Otilia Manasoiu</p><h1>Code</h1><p>Scientific computing for modelling, transforming and forecasting Lyman-α clustering.</p></section></header>
-<main id="main"><article class="content">
-<p class="kicker">Open workflows</p>
-<h2>Tools I work with</h2>
+<section class="page-hero"><p class="eyebrow">Otilia Manasoiu</p><h1>Code</h1><p>Scientific computing for modelling, transforming and forecasting Lyman-α clustering.</p></section>
+</header>
+<main id="main">
+<article class="content">
+<p class="kicker">Toolkit</p>
+<h2>Software I work with</h2>
 <div class="tool-grid">
-<div class="tool"><h3>Python</h3><p>Numerical modelling, covariance construction, validation tests and visualisation.</p></div>
-<div class="tool"><h3>Vega</h3><p>Modelling and fitting Lyman-α forest correlation functions.</p></div>
-<div class="tool"><h3>picca</h3><p>Measurement and analysis tools for Lyman-α clustering.</p></div>
-<div class="tool"><h3>FFTLog</h3><p>Fast logarithmic transforms between power spectra and correlation functions.</p></div>
+<div class="tool"><h3><a href="https://github.com/igmhub/picca" target="_blank" rel="noreferrer">picca</a></h3><p>Measures the Lyα correlation functions, distortion matrices and covariances from DESI data and mocks.</p></div>
+<div class="tool"><h3><a href="https://github.com/andreicuceu/vega" target="_blank" rel="noreferrer">Vega</a></h3><p>Models and fits the Lyα correlation functions; also gives the Fisher matrix for forecasts.</p></div>
+<div class="tool"><h3><a href="https://github.com/igmhub/lyaforecast" target="_blank" rel="noreferrer">lyaforecast</a></h3><p>Fourier-space power spectra and noise for a given survey, the starting point of my analytical covariance.</p></div>
+<div class="tool"><h3><a href="https://github.com/xfangcosmo/2DFFTLog" target="_blank" rel="noreferrer">2D-FFTLog</a></h3><p>Fast double spherical-Bessel transforms (Fang, Eifler &amp; Krause 2020), used to take the covariance to real space.</p></div>
 </div>
 <h2>GitHub</h2>
-<p>My public coding work and future research repositories live on <a href="https://github.com/OtiliaIrina" target="_blank" rel="noreferrer">github.com/OtiliaIrina</a>.</p>
-<p><a class="button primary" style="background:#171722;color:white;border-color:#171722" href="https://github.com/OtiliaIrina" target="_blank" rel="noreferrer">Open GitHub ↗</a></p>
-</article></main>
-<footer><div class="footer-inner"><span>© <span data-year></span> Otilia Manasoiu</span><span><a href="https://github.com/OtiliaIrina" target="_blank" rel="noreferrer">GitHub</a> · Built as a lightweight static site.</span></div></footer>
-<script src="stars.js"></script>
-</body></html>
+<p>My public code lives on <a href="https://github.com/OtiliaIrina" target="_blank" rel="noreferrer">github.com/OtiliaIrina</a>.</p>
+</article>
+</main>
+<footer><div class="footer-inner"><span>© <span data-year></span> Otilia Manasoiu</span><span><a href="https://github.com/OtiliaIrina" target="_blank" rel="noreferrer">GitHub</a> · Department of Physics &amp; Astronomy, UCL</span></div></footer>
+<script src="stars.js?v=3"></script>
+</body>
+</html>
